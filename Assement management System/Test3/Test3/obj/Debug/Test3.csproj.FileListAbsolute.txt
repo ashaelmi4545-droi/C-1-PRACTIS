@@ -1,0 +1,10 @@
+C:\Users\Dell\source\repos\Test3\Test3\bin\Debug\Test3.exe.config
+C:\Users\Dell\source\repos\Test3\Test3\bin\Debug\Test3.exe
+C:\Users\Dell\source\repos\Test3\Test3\bin\Debug\Test3.pdb
+C:\Users\Dell\source\repos\Test3\Test3\obj\Debug\Test3.csproj.AssemblyReference.cache
+C:\Users\Dell\source\repos\Test3\Test3\obj\Debug\Test3.Form1.resources
+C:\Users\Dell\source\repos\Test3\Test3\obj\Debug\Test3.Properties.Resources.resources
+C:\Users\Dell\source\repos\Test3\Test3\obj\Debug\Test3.csproj.GenerateResource.cache
+C:\Users\Dell\source\repos\Test3\Test3\obj\Debug\Test3.csproj.CoreCompileInputs.cache
+C:\Users\Dell\source\repos\Test3\Test3\obj\Debug\Test3.exe
+C:\Users\Dell\source\repos\Test3\Test3\obj\Debug\Test3.pdb
