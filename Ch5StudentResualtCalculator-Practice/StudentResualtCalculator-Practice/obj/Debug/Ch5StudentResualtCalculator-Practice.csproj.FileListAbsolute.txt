@@ -1,0 +1,11 @@
+C:\Users\HP\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\bin\Debug\StudentResualtCalculator-Practice.exe.config
+C:\Users\HP\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\bin\Debug\StudentResualtCalculator-Practice.exe
+C:\Users\HP\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\bin\Debug\StudentResualtCalculator-Practice.pdb
+C:\Users\HP\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\Ch5StudentResualtCalculator-Practice.csproj.AssemblyReference.cache
+C:\Users\HP\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.exe.config
+C:\Users\HP\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator_Practice.Form1.resources
+C:\Users\HP\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator_Practice.Properties.Resources.resources
+C:\Users\HP\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\Ch5StudentResualtCalculator-Practice.csproj.GenerateResource.cache
+C:\Users\HP\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\Ch5StudentResualtCalculator-Practice.csproj.CoreCompileInputs.cache
+C:\Users\HP\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.exe
+C:\Users\HP\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.pdb
