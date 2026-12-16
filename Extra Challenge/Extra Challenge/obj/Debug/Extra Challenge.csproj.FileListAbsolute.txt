@@ -1,0 +1,11 @@
+C:\Users\HP\Desktop\Extra Challenge\Extra Challenge\bin\Debug\Extra Challenge.exe.config
+C:\Users\HP\Desktop\Extra Challenge\Extra Challenge\bin\Debug\Extra Challenge.exe
+C:\Users\HP\Desktop\Extra Challenge\Extra Challenge\bin\Debug\Extra Challenge.pdb
+C:\Users\HP\Desktop\Extra Challenge\Extra Challenge\obj\Debug\Extra Challenge.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Extra Challenge\Extra Challenge\obj\Debug\Extra_Challenge.Form1.resources
+C:\Users\HP\Desktop\Extra Challenge\Extra Challenge\obj\Debug\Extra_Challenge.Properties.Resources.resources
+C:\Users\HP\Desktop\Extra Challenge\Extra Challenge\obj\Debug\Extra Challenge.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\Extra Challenge\Extra Challenge\obj\Debug\Extra Challenge.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Extra Challenge\Extra Challenge\obj\Debug\Extra Challenge.exe
+C:\Users\HP\Desktop\Extra Challenge\Extra Challenge\obj\Debug\Extra Challenge.pdb
+C:\Users\HP\Desktop\Extra Challenge\Extra Challenge\obj\Debug\Extra Challenge.exe.config

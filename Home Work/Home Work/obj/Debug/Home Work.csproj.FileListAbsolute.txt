@@ -1,0 +1,11 @@
+C:\Users\HP\Desktop\Home Work\Home Work\obj\Debug\Home Work.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Home Work\Home Work\obj\Debug\Home_Work.Form1.resources
+C:\Users\HP\Desktop\Home Work\Home Work\obj\Debug\Home_Work.Properties.Resources.resources
+C:\Users\HP\Desktop\Home Work\Home Work\obj\Debug\Home Work.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\Home Work\Home Work\obj\Debug\Home Work.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Home Work\Home Work\bin\Debug\Home Work.exe.config
+C:\Users\HP\Desktop\Home Work\Home Work\bin\Debug\Home Work.exe
+C:\Users\HP\Desktop\Home Work\Home Work\bin\Debug\Home Work.pdb
+C:\Users\HP\Desktop\Home Work\Home Work\obj\Debug\Home Work.exe
+C:\Users\HP\Desktop\Home Work\Home Work\obj\Debug\Home Work.pdb
+C:\Users\HP\Desktop\Home Work\Home Work\obj\Debug\Home Work.exe.config
