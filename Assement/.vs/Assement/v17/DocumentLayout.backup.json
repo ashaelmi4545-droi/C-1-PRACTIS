@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\Assement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2798D0D-97F3-46D1-9414-0C59E7C25028}|Assement\\Assement.csproj|C:\\Users\\HP\\Desktop\\Assement\\assement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2798D0D-97F3-46D1-9414-0C59E7C25028}|Assement\\Assement.csproj|solutionrelative:assement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2798D0D-97F3-46D1-9414-0C59E7C25028}|Assement\\Assement.csproj|c:\\users\\hp\\desktop\\assement\\assement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C2798D0D-97F3-46D1-9414-0C59E7C25028}|Assement\\Assement.csproj|solutionrelative:assement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Assement\\Assement\\Form1.cs",
+              "RelativeDocumentMoniker": "Assement\\Form1.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Assement\\Assement\\Form1.cs*",
+              "RelativeToolTip": "Assement\\Form1.cs*",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwDgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T10:51:30.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Assement\\Assement\\Form1.cs",
+              "RelativeDocumentMoniker": "Assement\\Form1.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Assement\\Assement\\Form1.cs [Design]*",
+              "RelativeToolTip": "Assement\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T13:09:21.235Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

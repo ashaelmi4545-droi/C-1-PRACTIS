@@ -1,0 +1,11 @@
+C:\Users\HP\Desktop\Chapter5\Chapter5\bin\Debug\Chapter5.exe.config
+C:\Users\HP\Desktop\Chapter5\Chapter5\bin\Debug\Chapter5.exe
+C:\Users\HP\Desktop\Chapter5\Chapter5\bin\Debug\Chapter5.pdb
+C:\Users\HP\Desktop\Chapter5\Chapter5\obj\Debug\Student Result Practs.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Chapter5\Chapter5\obj\Debug\Chapter5.Form1.resources
+C:\Users\HP\Desktop\Chapter5\Chapter5\obj\Debug\Chapter5.Properties.Resources.resources
+C:\Users\HP\Desktop\Chapter5\Chapter5\obj\Debug\Student Result Practs.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\Chapter5\Chapter5\obj\Debug\Student Result Practs.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Chapter5\Chapter5\obj\Debug\Chapter5.exe
+C:\Users\HP\Desktop\Chapter5\Chapter5\obj\Debug\Chapter5.pdb
+C:\Users\HP\Desktop\Chapter5\Chapter5\obj\Debug\Chapter5.exe.config

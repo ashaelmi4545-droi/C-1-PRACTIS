@@ -1,0 +1,11 @@
+C:\Users\HP\Desktop\Assement\Assement\bin\Debug\Assement.exe.config
+C:\Users\HP\Desktop\Assement\Assement\bin\Debug\Assement.exe
+C:\Users\HP\Desktop\Assement\Assement\bin\Debug\Assement.pdb
+C:\Users\HP\Desktop\Assement\Assement\obj\Debug\Assement.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Assement\Assement\obj\Debug\Assement.Form1.resources
+C:\Users\HP\Desktop\Assement\Assement\obj\Debug\Assement.Properties.Resources.resources
+C:\Users\HP\Desktop\Assement\Assement\obj\Debug\Assement.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\Assement\Assement\obj\Debug\Assement.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Assement\Assement\obj\Debug\Assement.exe
+C:\Users\HP\Desktop\Assement\Assement\obj\Debug\Assement.pdb
+C:\Users\HP\Desktop\Assement\Assement\obj\Debug\Assement.exe.config
