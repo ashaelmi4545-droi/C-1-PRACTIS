@@ -1,0 +1,11 @@
+C:\Users\HP\Desktop\My practes\My practes\obj\Debug\My practes.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\My practes\My practes\obj\Debug\My_practes.Form1.resources
+C:\Users\HP\Desktop\My practes\My practes\obj\Debug\My_practes.Properties.Resources.resources
+C:\Users\HP\Desktop\My practes\My practes\obj\Debug\My practes.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\My practes\My practes\obj\Debug\My practes.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\My practes\My practes\bin\Debug\My practes.exe.config
+C:\Users\HP\Desktop\My practes\My practes\bin\Debug\My practes.exe
+C:\Users\HP\Desktop\My practes\My practes\bin\Debug\My practes.pdb
+C:\Users\HP\Desktop\My practes\My practes\obj\Debug\My practes.exe
+C:\Users\HP\Desktop\My practes\My practes\obj\Debug\My practes.pdb
+C:\Users\HP\Desktop\My practes\My practes\obj\Debug\My practes.exe.config
